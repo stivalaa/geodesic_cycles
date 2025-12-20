@@ -29,6 +29,8 @@ Keywords: Geodesic cycle, Isometric cycle, Exponential random graph model, ERGM,
 
 ## Code and scripts
 
+[![DOI](https://zenodo.org/badge/277995651.svg)](https://doi.org/10.5281/zenodo.17993470)
+
 The code for finding "atomic cycles" uses the Waffles machine learning library https://github.com/mikegashler/waffles.
 
 The code for counting geodesic cycles uses the CYPATH software from http://research.nii.ac.jp/~uno/code/cypath11.zip (see http://research.nii.ac.jp/~uno/code/cypath.html) to find chordless cycles.
